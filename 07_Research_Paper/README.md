@@ -1,3 +1,4 @@
 # Research Paper
 
-The manuscript is being revised and is not currently posted.
+- [Research paper (AMA Word document)](HIPAA_GDPR_Research_Paper_AMA.docx)
+- [Research poster (PDF)](HIPAA_GDPR_Research_Poster.pdf)

@@ -43,9 +43,9 @@ For each topic, it records HIPAA and GDPR requirements, supporting provisions, s
 | [Comparison matrix](04_Comparison_Matrix/) | Readable comparisons and the downloadable Excel workbook |
 | [Research findings](05_Research_Findings/) | Comparative findings across eight domains |
 | [Discussion, limitations and conclusion](06_Discussion_Limitations_Conclusion/) | Interpretation, study boundaries and concluding synthesis |
-| [Research paper](07_Research_Paper/) | Manuscript being revised; files are not currently posted |
+| [Research paper](07_Research_Paper/) | AMA manuscript and research poster |
 
-The proposal, source registers, literature review, comparison matrix, findings, discussion, limitations and conclusion are available in this repository. The manuscript is being revised and is not currently posted. Source-version limitations and unresolved verification issues are recorded with the relevant evidence.
+The proposal, source registers, literature review, comparison matrix, findings, discussion, limitations and conclusion are available in this repository. The AMA manuscript and research poster are available in the Research Paper folder. Source-version limitations and unresolved verification issues are recorded with the relevant evidence.
 
 A [research application](08_Research_Application/) remains a planned optional extension for exploring the comparisons. It is separate from the written study's deliverables.
 
